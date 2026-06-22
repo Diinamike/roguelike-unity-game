@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c72f903dcdae02442a3e9842b35eee7e, type: 3}
+  m_Name: BasicCardWeapon
+  m_EditorClassIdentifier: 
+  damage: 100
+  fireRate: 1
+  projectileSpeed: 10
+  projectileLifetime: 3
+  projectileSprite: {fileID: -1441455334, guid: 6cc34f36edd1b3f4c9dce7de72486d77, type: 3}
+  projectileScale: 0.5
+  projectileCount: 1
+  spreadAngle: 15
+  isPiercing: 0
+  maxPierceCount: 0
+  hasKnockback: 0
+  knockbackForce: 5

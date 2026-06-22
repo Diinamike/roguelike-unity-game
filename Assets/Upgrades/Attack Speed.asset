@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 28e4eba65929c5545bf591d3cc420bbc, type: 3}
+  m_Name: Attack Speed
+  m_EditorClassIdentifier: 
+  cardSprite: {fileID: 1579486336, guid: b4a398dced318674e8d256df714d86af, type: 3}
+  upgradeName: "\u0421\u043A\u043E\u0440\u043E\u0441\u0442\u044C \u0430\u0442\u0430\u043A\u0438"
+  description: "\u0411\u044B\u0441\u0442\u0440\u0435\u0435 \u0430\u0442\u0430\u043A\u0430
+    \u043D\u0430 0.1"
+  upgradeType: 4
+  healthBonus: 0
+  healthRegenPerSecond: 0
+  damageBonus: 0
+  projectileBonus: 0
+  speedBonus: 0
+  attackSpeedBonus: 0.1

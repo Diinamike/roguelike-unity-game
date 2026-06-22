@@ -1,0 +1,77 @@
+# =============== Unity generated folders ===============
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+UserSettings/
+
+# =============== MemoryCaptures ===============
+MemoryCaptures/
+
+# =============== Asset meta data ===============
+# Обычно meta файлы НУЖНЫ — не игнорируй их
+!/[Aa]ssets/**/*.meta
+!/[Pp]ackages/**/*.meta
+!/[Pp]rojectSettings/**/*.meta
+
+# =============== Visual Studio / Rider ===============
+.vs/
+.idea/
+.gradle/
+ExportedObj/
+.consulo/
+
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# =============== OS generated ===============
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# =============== Unity cache ===============
+/[Aa]ssets/AssetStoreTools*
+
+# =============== Build results ===============
+*.apk
+*.aab
+*.unitypackage
+*.app
+*.exe
+*.ipa
+*.xcodeproj
+*.xcworkspace
+
+# =============== Addressables ===============
+/[Aa]ssets/[Aa]ddressableAssetsData/*/*.bin*
+
+# =============== Crash reports ===============
+sysinfo.txt
+
+# =============== Auto-generated Lighting ===============
+/[Aa]ssets/LightmapSnapshot*
+
+# =============== Rider ===============
+.idea/
+*.sln.iml
+
+# =============== VSCode ===============
+.vscode/
+
+# =============== JetBrains ===============
+*.DotSettings.user
